@@ -1,7 +1,7 @@
 # Project 06 Technical Implementation Guide
 
-**Owner / implementation attribution:** Ganesh Karanam  
-**Project:** Enterprise Agentic AI Platform  
+**Owner / implementation attribution:** Ganesh Karanam<br>
+**Project:** Enterprise Agentic AI Platform<br>
 **Runtime:** Python 3.10, FastAPI, Pydantic 2, SQLite, Ollama HTTP API, MCP Python SDK 1.30.0
 
 ## Purpose and boundaries

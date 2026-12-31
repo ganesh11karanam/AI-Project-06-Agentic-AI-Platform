@@ -101,4 +101,3 @@ def test_approval_permission_identity_owner_and_replay(client):
     assert approved.status_code==200 and approved.json()["approved_by"]=="bob"
     assert client.post(f"/approvals/{approval_id}/decision",headers={"Authorization":"Bearer approver-token"},json={"approve":True}).status_code==409
     assert client.post(f"/approvals/{approval_id}/decision",headers={"Authorization":"Bearer approver-token"},json={"approve":True,"approved_by":"bob"}).status_code==422
-
