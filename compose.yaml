@@ -1,0 +1,15 @@
+services:
+  agent-platform:
+    build: .
+    ports:
+      - "127.0.0.1:8060:8060"
+    environment:
+      PROJECT06_DATABASE_PATH: /var/lib/project06/project06.db
+      PROJECT06_LOCAL_TOKENS: ${PROJECT06_LOCAL_TOKENS:?Set PROJECT06_LOCAL_TOKENS in your shell}
+      PROJECT06_OLLAMA_URL: ${PROJECT06_OLLAMA_URL:-http://host.docker.internal:11434}
+      PROJECT06_OLLAMA_MODEL: ${PROJECT06_OLLAMA_MODEL:-qwen2.5:0.5b}
+    volumes:
+      - project06-data:/var/lib/project06
+    restart: "no"
+volumes:
+  project06-data:

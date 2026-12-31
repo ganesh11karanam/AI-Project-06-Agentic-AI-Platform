@@ -1,0 +1,10 @@
+# Runtime for Python 3.10.22 in the existing enterprise-rag environment
+fastapi==0.162.5
+uvicorn==0.54.0
+pydantic==2.14.4
+pydantic-settings==2.15.0
+httpx==0.29.0
+mcp==1.30.0
+
+# Test tools already present in the inspected environment
+pytest==9.2.0
